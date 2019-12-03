@@ -121,7 +121,7 @@ trigger:
 
 write:
 
-## About PSF
+## About PSFs
 
 We can consider different PSFs:
 
